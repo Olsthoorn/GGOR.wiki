@@ -1,0 +1,1 @@
+For download a LyX document processor see [www.Lyx.org](https://www.lyx.org/)
